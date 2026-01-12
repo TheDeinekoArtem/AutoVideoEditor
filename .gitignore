@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# PyCharm
+.idea/
+
+# Media files (Не грузим видео на гитхаб!)
+*.mp4
+*.wav
+*.mp3
+
+# Output files
+*.xml
+*.edl
